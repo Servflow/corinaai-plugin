@@ -1,13 +1,13 @@
-# CorinaAI plugin for Claude
+# CorinaAI plugin for Claude and Codex
 
-Set up and run [CorinaAI](https://corinaai.com), the AI agent for customer support, from Claude.
+Set up and run [CorinaAI](https://corinaai.com), the AI agent for customer support, from Claude or Codex.
 
 The plugin adds:
 
 - **The CorinaAI connector:** the MCP server at `https://server.corinaai.com/mcp`.
 - **Three skills:** set up CorinaAI, write a procedure, and check conversations.
 
-## Install
+## Install in Claude
 
 1. In Claude, open **Customize > Plugins**.
 2. Click **Add**, then **Add marketplace**, and enter `Servflow/corinaai-plugin`.
@@ -20,6 +20,14 @@ In Claude Code, run:
 /plugin marketplace add Servflow/corinaai-plugin
 /plugin install corinaai@corinaai
 ```
+
+## Install in Codex
+
+1. Run `codex plugin marketplace add Servflow/corinaai-plugin`.
+2. In the ChatGPT desktop app, open the **Plugins Directory**, choose the **CorinaAI** marketplace, and install **CorinaAI**.
+3. When asked, sign in with your CorinaAI account.
+
+## Accounts
 
 Each person signs in with their own CorinaAI account and sees only their own teams.
 

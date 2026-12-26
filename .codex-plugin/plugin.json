@@ -1,0 +1,38 @@
+{
+  "name": "corinaai",
+  "version": "0.1.0",
+  "description": "Set up and run CorinaAI, the AI agent for customer support, from Codex.",
+  "author": {
+    "name": "Servflow"
+  },
+  "homepage": "https://corinaai.com",
+  "repository": "https://github.com/Servflow/corinaai-plugin",
+  "license": "MIT",
+  "keywords": [
+    "customer support",
+    "ai agent",
+    "corinaai"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./codex.mcp.json",
+  "interface": {
+    "displayName": "CorinaAI",
+    "shortDescription": "Set up and run CorinaAI, the AI agent for customer support.",
+    "longDescription": "Connect channels, add knowledge, write procedures, set the tone and rules, and check conversations that need attention, in your CorinaAI team.",
+    "developerName": "Servflow",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "websiteURL": "https://corinaai.com",
+    "privacyPolicyURL": "https://corinaai.com/policies/privacy",
+    "termsOfServiceURL": "https://corinaai.com/policies/terms",
+    "defaultPrompt": [
+      "List my CorinaAI procedures",
+      "What conversations need attention?"
+    ],
+    "composerIcon": "./assets/logo.png",
+    "logo": "./assets/logo.png"
+  }
+}

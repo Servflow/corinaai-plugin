@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "corinaai": {
+      "url": "https://server.corinaai.com/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://auth.servflow.io/authorize",
+            "tokenUrl": "https://auth.servflow.io/oauth/token",
+            "resource": "https://server.corinaai.com/mcp",
+            "defaultScopes": [
+              "openid",
+              "profile",
+              "email",
+              "offline_access"
+            ],
+            "client": {
+              "mode": "provided",
+              "clientId": "hgUy2zalRR9VZtcsiVDpjU5N9vqhM3gP",
+              "tokenEndpointAuthMethod": "none"
+            }
+          }
+        }
+      }
+    }
+  }
+}

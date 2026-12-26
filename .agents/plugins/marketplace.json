@@ -1,0 +1,20 @@
+{
+  "name": "corinaai",
+  "interface": {
+    "displayName": "CorinaAI"
+  },
+  "plugins": [
+    {
+      "name": "corinaai",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
