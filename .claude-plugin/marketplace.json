@@ -1,6 +1,9 @@
 {
   "name": "corinaai",
-  "owner": { "name": "Servflow" },
+  "description": "The CorinaAI plugin for Claude.",
+  "owner": {
+    "name": "Servflow"
+  },
   "plugins": [
     {
       "name": "corinaai",
