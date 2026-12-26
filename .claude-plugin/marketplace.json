@@ -1,0 +1,11 @@
+{
+  "name": "corinaai",
+  "owner": { "name": "Servflow" },
+  "plugins": [
+    {
+      "name": "corinaai",
+      "source": "./",
+      "description": "Set up and run CorinaAI from Claude."
+    }
+  ]
+}

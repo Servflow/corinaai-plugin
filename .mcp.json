@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "corinaai": {
+      "type": "http",
+      "url": "https://server.corinaai.com/mcp"
+    }
+  }
+}
