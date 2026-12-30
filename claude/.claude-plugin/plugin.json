@@ -8,7 +8,7 @@
   },
   "homepage": "https://corinaai.com",
   "repository": "https://github.com/Servflow/corinaai-plugin",
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "privacyPolicyUrl": "https://corinaai.com/policies/privacy",
   "termsOfServiceUrl": "https://corinaai.com/policies/terms"

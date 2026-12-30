@@ -32,3 +32,12 @@ In Claude Code, run:
 Each person signs in with their own CorinaAI account and sees only their own teams.
 
 If Claude can't sign in on its own, add the connector by hand with the **MCP URL** and **Client ID** from **Settings > API access** in the CorinaAI app.
+
+## Layout
+
+- `claude/` holds the Claude plugin: its manifest, the connector, and the skills.
+- The repository root holds the Codex plugin, which uses the same skills.
+
+## Support
+
+Write to help@corinaai.com.

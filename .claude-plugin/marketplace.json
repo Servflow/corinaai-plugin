@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "corinaai",
-      "source": "./",
+      "source": "./claude",
       "description": "Set up and run CorinaAI from Claude."
     }
   ]

@@ -13,7 +13,7 @@
     "ai agent",
     "corinaai"
   ],
-  "skills": "./skills/",
+  "skills": "./claude/skills/",
   "mcpServers": "./codex.mcp.json",
   "interface": {
     "displayName": "CorinaAI",
