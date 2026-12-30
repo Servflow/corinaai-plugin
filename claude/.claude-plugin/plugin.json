@@ -11,5 +11,11 @@
   "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "privacyPolicyUrl": "https://corinaai.com/policies/privacy",
-  "termsOfServiceUrl": "https://corinaai.com/policies/terms"
+  "termsOfServiceUrl": "https://corinaai.com/policies/terms",
+  "supportUrl": "mailto:help@corinaai.com",
+  "keywords": [
+    "customer support",
+    "ai agent",
+    "corinaai"
+  ]
 }
