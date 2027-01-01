@@ -21,6 +21,8 @@ In Claude Code, run:
 
 The plugin runs no code on your machine. It connects Claude to the CorinaAI MCP server. When you ask Claude to read or change something in CorinaAI, Claude sends that request to `https://server.corinaai.com/mcp`, under your CorinaAI sign-in. The server returns data from your own teams only.
 
+When Claude asks, sign in with your CorinaAI account, or create one. Claude Code listens on port `8914` of your computer for the sign-in's answer.
+
 Sign-in goes through `https://auth.servflow.io`. See the [privacy policy](https://corinaai.com/policies/privacy).
 
 ## Support
