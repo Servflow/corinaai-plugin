@@ -12,7 +12,7 @@ The plugin adds:
 1. In Claude, open **Customize > Plugins**.
 2. Click **Add**, then **Add marketplace**, and enter `Servflow/corinaai-plugin`.
 3. Install **CorinaAI**.
-4. When Claude asks, sign in with your CorinaAI account.
+4. When Claude asks, sign in with your CorinaAI account, or create one.
 
 In Claude Code, run:
 
@@ -29,9 +29,11 @@ In Claude Code, run:
 
 ## Accounts
 
-Each person signs in with their own CorinaAI account and sees only their own teams.
+Each person signs in with their own CorinaAI account and sees only their own teams. A person with no account can create one on the sign-in page, and Claude then creates their team.
 
-If Claude can't sign in on its own, add the connector by hand with the **MCP URL** and **Client ID** from **Settings > API access** in the CorinaAI app.
+Claude Code listens on port `8914` of your computer for the sign-in's answer. If another program uses that port, close it, then sign in again.
+
+Claude Code signs in with no other setup. If Claude on the web or the desktop can't sign in on its own, add the connector by hand with the **MCP URL** and **Client ID** from **Settings > API access** in the CorinaAI app.
 
 ## Layout
 

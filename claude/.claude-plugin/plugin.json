@@ -1,7 +1,7 @@
 {
   "name": "corinaai",
   "displayName": "CorinaAI",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Set up and run CorinaAI, the AI agent for customer support, from Claude.",
   "author": {
     "name": "Servflow"
