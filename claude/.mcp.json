@@ -2,7 +2,12 @@
   "mcpServers": {
     "corinaai": {
       "type": "http",
-      "url": "https://server.corinaai.com/mcp"
+      "url": "https://server.corinaai.com/mcp",
+      "oauth": {
+        "clientId": "hgUy2zalRR9VZtcsiVDpjU5N9vqhM3gP",
+        "callbackPort": 8914,
+        "scopes": "openid profile email offline_access"
+      }
     }
   }
 }
