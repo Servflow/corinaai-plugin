@@ -5,7 +5,7 @@ description: Set up a team's CorinaAI AI agent. Use when the person wants to sta
 
 # Set up CorinaAI
 
-1. Call `list_teams`. If the person is on several teams, ask which one, and send its ID as `team_id` in every call.
+1. Call `list_teams`. If the person is on no team, ask what to name their team, then call `create_team`. If they are on several teams, ask which one, and send its ID as `team_id` in every call.
 2. Call `get_team` to see what's done. Skip any step that's already done.
 3. Work through the steps in this order, one at a time. Before each change, say what you'll do and wait for a yes.
    1. **Connect a channel:** `connect_email` returns a sign-in link for the mailbox. For the website chat, follow "Add the website chat to the site".
